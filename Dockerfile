@@ -1,5 +1,5 @@
 # Pull the official Crafty Controller image
-FROM registry.gitlab.com/crafty-controller/crafty-4:latest
+FROM binhex/arch-crafty-4
 
 # Switch to root to fix directory ownership
 USER root
