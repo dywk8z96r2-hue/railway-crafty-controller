@@ -1,0 +1,12 @@
+{
+  "$schema": "https://railway.com",
+  "deploy": {
+    "numReplicas": 1,
+    "restartPolicyType": "ON_FAILURE",
+    "healthcheckPath": null
+  },
+  "networking": {
+    "tcpAndUdpAccessibility": "PUBLIC",
+    "proxyProtocol": "HTTPS"
+  }
+}
