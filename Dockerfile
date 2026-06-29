@@ -1,5 +1,5 @@
 # Pull the official Crafty Controller image
-FROM ://gitlab.com
+FROM registry.gitlab.com/crafty-controller/crafty-4:latest
 
 # Switch to root to fix directory ownership
 USER root
